@@ -17,6 +17,6 @@ files)
 ## 🛠 How to Compile & Run
 Open the solution file in Visual Studio 2022 or compile via developer command prompt:
 ```cmd
-cl ch1/helloWorld.c
-helloWorld.exe
+cl ch1/1.1_ex1.1_helloWorld.c
+1.1_ex1.1_helloWorld.exe
 ```
