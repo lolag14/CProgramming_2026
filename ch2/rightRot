@@ -1,0 +1,20 @@
+#include <limits.h>
+#include <stdio.h>
+
+// Performs a right rotation on the bits of an unsigned integer x by n positions.
+unsigned int rightrot(unsigned int x, int n)
+{
+    const int bits = (int)(sizeof(x) * CHAR_BIT);
+
+    n %= bits;
+    if (n == 0)
+        return x;
+
+    return (x >> n) | (x << (bits - n));
+}
+
+int main(void)
+{
+    printf("%u\n", rightrot(1U, 1));
+    return 0;
+}
